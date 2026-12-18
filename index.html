@@ -8,15 +8,74 @@
     <link rel="stylesheet" href="./style/style.css" />
   </head>
   <body>
-    <div class="wrapper flow">
-      <h1>작은 작업실을 꾸미며 배운 것들</h1>
-      <div class="button">버튼텍스트</div>
+    <input type="checkbox" id="light" class="visually-hidden" />
+    <input type="checkbox" id="closed" class="visually-hidden" />
+    <input type="checkbox" id="open" class="visually-hidden" />
+    <label for="closed" class="door">
+      <span class="door__title">geschlossen</span>
+      <span class="door__sub">1933 — klicken zum öffnen</span>
+    </label>
+    <label for="open" class="window">
+      <span class="door__title">geöffnet</span>
+      <span class="door__sub">1919 — klicken zum schließen</span>
+    </label>
 
-      <img
-        class="fadein"
-        src="https://picsum.photos/seed/studio-hero/1600/700"
-        alt="햇빛이 들어오는 작업실 전경"
-      />
-    </div>
+    <main class="poster">
+      <div class="panel"></div>
+      <div class="tab"></div>
+      <div class="bar"></div>
+      <label for="light" class="shape" aria-label="licht an / aus"></label>
+      <div class="cord" aria-hidden="true">
+        <span class="cord__pull">
+          <span class="cord__line"></span>
+          <span class="cord__knob"></span>
+        </span>
+      </div>
+
+      <p class="exhibit">
+        <span class="orange">ausstellung im meisterhaus</span>
+        <span class="blue">kandinsky/klee</span>
+      </p>
+      <time class="date">22. november – 31. märz</time>
+
+      <h1 aria-label="bauhaus">
+        <span style="--i: 0">b</span><span style="--i: 1">a</span
+        ><span style="--i: 2">u</span><span style="--i: 3">h</span
+        ><span style="--i: 4">a</span><span style="--i: 5">u</span
+        ><span style="--i: 6">s</span>
+      </h1>
+      <label for="open" class="from">1919</label>
+      <div class="line"><span></span></div>
+      <label for="closed" class="to">1933</label>
+      <p class="sub">aus den beständen der stiftung bauhaus dessau</p>
+
+      <section class="text">
+        <p>
+          바우하우스는 1919년 발터 그로피우스가 바이마르에 세운 조형 학교다.
+          건축을 중심으로 회화, 공예, 사진, 타이포그래피를 하나의 교육 안에서
+          다뤘다. 1925년 데사우로 옮겼고, 1926년에 새 교사를 완성했다.
+        </p>
+        <p>
+          이 포스터가 알리는 전시는 데사우 바우하우스 재단의 소장품을 바탕으로
+          한다. 장소는 칸딘스키와 클레가 이웃으로 살았던 마이스터하우스다.
+          1933년 문을 닫기까지 14년 동안 바우하우스는 현대 디자인의 방향을
+          바꿨다.
+        </p>
+      </section>
+
+      <address class="address">
+        <span>ebertallee 69/71</span>
+        <span>06846 dessau</span>
+        <span>tel 0340/6 610934</span>
+        <span>fax -35</span>
+        <span>kandinsky-klee-haus@meisterhaeuser.de</span>
+      </address>
+
+      <div class="hours">
+        <span>öffnungszeiten</span>
+        <p><b>bis 14.02.</b> di – so 10.00 – 17.00 uhr</p>
+        <p><b>ab 15.02.</b> di – so 10.00 – 18.00 uhr</p>
+      </div>
+    </main>
   </body>
 </html>
